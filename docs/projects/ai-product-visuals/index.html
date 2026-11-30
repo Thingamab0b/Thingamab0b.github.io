@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdfcf9">
+  <title>AI Product Visuals | Yuxing</title><meta name="description" content="A product film and key visuals for Xiaomi Smart Display Switch 2, combining industrial geometry, AI-generated scenes and scripted rendering.">
+  <link rel="canonical" href="https://thingamab0b.github.io/projects/ai-product-visuals/">
+  <link rel="alternate" hreflang="en" href="https://thingamab0b.github.io/projects/ai-product-visuals/">
+  <link rel="alternate" hreflang="zh-CN" href="https://thingamab0b.github.io/cn/projects/ai-product-visuals/">
+  <link rel="alternate" hreflang="x-default" href="https://thingamab0b.github.io/projects/ai-product-visuals/">
+  <script src="/assets/portfolio/language.js"></script>
+  <link rel="icon" href="/assets/portfolio/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/portfolio/fonts/outfit-variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/assets/portfolio/portfolio.css">
+
+  <script src="/assets/portfolio/portfolio.js" defer></script>
+
+<link rel="stylesheet" href="/assets/portfolio/sleep-pod.css">
+<link rel="stylesheet" href="/assets/portfolio/portfolio-refinements.css">
+<link rel="stylesheet" href="/assets/portfolio/ai-product-visuals.css">
+
+</head>
+<body class="case-page" id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header highlight-border" data-node-id="1:10">
+  <a class="wordmark" href="/" aria-label="Yuxing portfolio home">Yuxing.</a>
+  <nav aria-label="Main navigation">
+    <a href="/" class="">Home</a>
+    <a href="/#about">About</a>
+    <a href="/#experience">Experience</a>
+    <a href="/#projects" class="active highlight-border" aria-current="true">Projects</a>
+  </nav>
+  <a class="language-switch" href="/cn/projects/ai-product-visuals/" data-language="zh" lang="zh-CN" aria-label="Switch to Chinese">中文</a>
+</header>
+
+<main id="main" class="case-content sleep-pod-case ai-visuals-case wrap">
+  <header class="case-intro">
+    <div class="case-meta"><a href="/#projects">← ALL PROJECTS</a><span>2026.09–10 / AI &amp; PRODUCT VISUALS</span></div>
+    <h1>Creating product films and images with AI</h1><p class="case-lead">Industrial models × AI scenes × scripted rendering and compositing</p>
+  </header>
+  <section class="case-section" id="film" aria-labelledby="film-title">
+    <h2 class="pod-section-title" id="film-title">Watch the finished film</h2>
+    <figure class="ai-film">
+      <video controls playsinline preload="none" poster="/assets/portfolio/projects/ai-product-visuals/cover.webp" width="1280" height="720" aria-label="Watch the finished film">
+        <source src="/assets/portfolio/projects/ai-product-visuals/product-film.mp4" type="video/mp4">
+        <a href="/assets/portfolio/projects/ai-product-visuals/product-film.mp4">If video playback is unavailable, open the MP4 directly.</a>
+      </video>
+      <figcaption>Product film · JD 16:9 edition, approximately 50 seconds. Original Chinese product copy and music; press play to watch.</figcaption>
+    </figure>
+  </section>
+  <section class="case-section" id="overview" aria-label="Project overview">
+    <div class="pod-summary"><article><h3>Goal</h3><p class="pod-summary-title">Make the product clear,<br>
+and its use easy to imagine</p><p class="pod-summary-body">Show the screen, materials and wiring while explaining button controls, lighting modes and connected-home scenarios.</p></article><article><h3>My role</h3><p class="pod-summary-title">Lead the creative direction,<br>
+and build with AI</p><p class="pod-summary-body">Starting from the original model and display assets, use AI-assisted 3D and compositing scripts, generated environments, timing alignment, upscaling, reframing and verification.</p></article><article><h3>Outcome</h3><p class="pod-summary-title">Core production in ~4 days,<br>
+then refinement and adaptation</p><p class="pod-summary-body">Produced an approximately 50-second film, five platform formats and architectural key visuals, followed by material, transition and framing refinements.</p></article></div>
+  </section>
+  <section class="case-section" id="workflow" aria-labelledby="workflow-title">
+    <h2 class="pod-section-title" id="workflow-title">Technical workflow: from industrial model to finished film</h2><p class="case-section-intro">I split production into two parallel paths: render the product from its industrial model and generate the environment with AI, then composite the product, display and setting on one timeline using scripts.</p>
+    <div class="ai-pipeline"><div class="ai-pipeline-lane"><h3>Product path</h3><ol><li>STP model + screen assets</li><li>AI-assisted Python / Blender</li><li>Product render + UI layers</li></ol></div><div class="ai-pipeline-lane"><h3>Scene path</h3><ol><li>References + action brief</li><li>Scene video generation in Flow</li><li>Home settings + human motion</li></ol></div><p class="ai-pipeline-merge">Scripted compositing and timing → upscaling and reframing → platform exports</p></div>
+    <ol class="ai-technical-steps"><li>
+      <div class="ai-step-heading"><span aria-hidden="true">01</span><div><h3>Convert the industrial model and prepare assets</h3><p class="ai-tools">STP · Python · Blender</p></div></div>
+      <div class="ai-step-content "><div><p>Start with the original STP assembly, converting 1,366 solids and approximately 1.23 million triangles. Extract actual screen UI from front-view product assets and keep product, display and environment assets separate.</p><p class="ai-step-result">Output: product geometry and display textures ready for lighting, camera motion and animation.</p></div></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">02</span><div><h3>Build 3D scenes and render scripts with AI</h3><p class="ai-tools">Python · Blender Cycles · Metal GPU</p></div></div>
+      <div class="ai-step-content has-evidence"><div><p>Use AI to write and revise Blender Python scripts for camera paths, lighting, materials and wiring animation. Render with Cycles on Metal GPU, layering materials to represent acrylic, rear printing and fine-matte buttons.</p><p class="ai-step-result">Implementation: preserve end-frame camera and lighting settings for the next shot, alongside editable scenes, textures and rendered frames.</p></div><img src="/assets/portfolio/projects/ai-product-visuals/wiring.webp" alt="Wiring and rear construction shown in the finished film" width="1280" height="720" loading="lazy"></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">03</span><div><h3>Generate settings while preserving the product and text</h3><p class="ai-tools">Flow · Reference images · Video generation</p></div></div>
+      <div class="ai-step-content "><div><p>Generate bedrooms, living rooms, curtains and robot-vacuum scenes from visual references and action descriptions. Use generated video as the environment layer; composite separate product renders and original UI assets to avoid regenerated geometry or text.</p><p class="ai-step-result">Implementation: place the 480 × 120 display content proportionally inside the 696 × 167 black band to retain the actual screen layout.</p></div></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">04</span><div><h3>Composite frame by frame and synchronize responses</h3><p class="ai-tools">Python · Alpha compositing · Frame mapping</p></div></div>
+      <div class="ai-step-content has-evidence"><div><p>Composite product, UI and scene layers with alpha channels and correct action timing. In the dual-room shot, move the living-room light change three frames earlier and the bedroom change two frames earlier, aligning both with the button press at three seconds. Use a stable frame to repair an unwanted opening exposure change.</p><p class="ai-step-result">Output: composited shots with product, display and environment responding on the same timeline.</p></div><img src="/assets/portfolio/projects/ai-product-visuals/lighting.webp" alt="Living-room lighting modes synchronized with the product display" width="1280" height="720" loading="lazy"></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">05</span><div><h3>AI upscaling and high-resolution compositing</h3><p class="ai-tools">Real-ESRGAN · ncnn Vulkan · Lanczos</p></div></div>
+      <div class="ai-step-content "><div><p>Upscale 90 source frames of a scene fourfold, from 1280 × 720 to 5120 × 2880, then downsample to 3840 × 2160. Preserve source-to-output frame mapping and action timing; retain separate high-resolution product and text layers.</p><p class="ai-step-result">Technical limit: AI upsampling and high-resolution compositing are not native 4K capture.</p></div></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">06</span><div><h3>Extend framing, encode and verify delivery</h3><p class="ai-tools">Background extension · Frame repair · MP4</p></div></div>
+      <div class="ai-step-content "><div><p>Adapt framing for landscape, square and portrait formats, extending backgrounds and completing products or arms beyond the original frame. Review transitions, local flicker, shadows and exposure, then verify duration, dimensions and full decoding.</p><p class="ai-step-result">Output: five platform editions with source scenes, production scripts and verification records retained for revisions.</p></div></div>
+    </li></ol>
+  </section>
+  <section class="case-section" id="results" aria-labelledby="results-title">
+    <h2 class="pod-section-title" id="results-title">Production efficiency and deliverables</h2>
+    <dl class="ai-comparison"><div><dt>Estimated conventional production</dt><dd><strong>CNY 50,000+ / ~3 weeks</strong><p>Reference budget and artist production time for a comparable film.</p></dd></div><div><dt>Core production for this project</dt><dd><strong>~4 days</strong><p>Led by me using AI generation, scripted rendering and compositing.</p></dd></div></dl>
+    <p class="data-note">Conventional cost and timing are my experience-based estimates, not a like-for-like supplier quote. The four days cover core production; later refinements and platform adaptations are additional.</p>
+    <h3 class="ai-formats-title">Deliver in platform-ready formats</h3><ul class="ai-formats"><li><strong>16:9</strong><span>JD</span></li><li><strong>1:1</strong><span>Douyin / Youpin</span></li><li><strong>3:4</strong><span>Tmall</span></li><li><strong>1080 × 1188</strong><span>Xiaomi Store</span></li></ul>
+    <p class="case-section-intro">This workflow connects 3D rendering, generative video and compositing: AI speeds up production while models, scripts and separate layers keep revisions precise.</p>
+  </section>
+  <a class="next-project" href="/projects/marketing-dashboard/"><p class="eyebrow">NEXT PROJECT</p><h2>Sleepal Marketing Dashboard <span aria-hidden="true">↗</span></h2><p>From business questions to AI-assisted full-stack delivery</p></a>
+</main>
+
+<footer class="site-footer" id="contact" data-node-id="1:189">
+  <div class="wrap footer-content">
+    <div class="footer-contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>Let’s talk.</h2><p class="footer-description">Let’s talk product, growth, or our next collaboration.</p></div>
+      <div class="email-block"><p class="eyebrow">EMAIL</p><a class="email-button highlight-border" href="mailto:yuxing_young@163.com">yuxing_young@163.com <img src="/assets/portfolio/figma/imgGroup.svg" alt="" width="13.6" height="13.6"></a></div>
+    </div>
+    <div class="footer-bottom"><a class="footer-wordmark" href="/">Yuxing.</a><span>Product &amp; Marketing</span><a class="blog-link" href="/zh/">Blog ↗</a><span class="copyright">© 2026 Yuxing Yang</span><a class="back-to-top" href="#top">Back to top <img src="/assets/portfolio/figma/imgGroup1.svg" alt="" width="15.6" height="15.6"></a></div>
+  </div>
+</footer>
+</body>
+</html>

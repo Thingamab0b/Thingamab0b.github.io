@@ -26,6 +26,15 @@
       "image": "数据看板交互示意，使用演示数据",
       "role": "产品定义 · AI 全栈开发 · 验证迭代",
       "src": "/assets/portfolio/projects/marketing-dashboard/cover.svg"
+    },
+    {
+      "slug": "ai-product-visuals",
+      "title": "AI 产品影像",
+      "category": "04 / AI VISUAL PRODUCTION",
+      "summary": "约 4 天，完成产品视频主体制作",
+      "image": "智能屏显开关产品视频中的深灰产品正面",
+      "role": "分镜 · AI 生成 · 三维与合成",
+      "src": "/assets/portfolio/projects/ai-product-visuals/cover.webp"
     }
   ],
   "experience": [

@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% block extra_head %}
+<link rel="stylesheet" href="/assets/portfolio/sleep-pod.css">
+<link rel="stylesheet" href="/assets/portfolio/portfolio-refinements.css">
+<link rel="stylesheet" href="/assets/portfolio/ai-product-visuals.css">
+{% endblock %}
+{% block content %}
+<main id="main" class="case-content sleep-pod-case ai-visuals-case wrap">
+  <header class="case-intro">
+    <div class="case-meta"><a href="/#projects">← ALL PROJECTS</a><span>{{project.date}}</span></div>
+    <h1>{{project.title}}</h1><p class="case-lead">{{project.lead}}</p>
+  </header>
+  <section class="case-section" id="film" aria-labelledby="film-title">
+    <h2 class="pod-section-title" id="film-title">{{project.filmTitle}}</h2>
+    <figure class="ai-film">
+      <video controls playsinline preload="none" poster="/assets/portfolio/projects/ai-product-visuals/cover.webp" width="1280" height="720" aria-label="{{project.filmTitle}}">
+        <source src="/assets/portfolio/projects/ai-product-visuals/product-film.mp4" type="video/mp4">
+        <a href="/assets/portfolio/projects/ai-product-visuals/product-film.mp4">{{project.filmFallback}}</a>
+      </video>
+      <figcaption>{{project.filmCaption}}</figcaption>
+    </figure>
+  </section>
+  <section class="case-section" id="overview" aria-label="项目概览">
+    <div class="pod-summary">{% for item in project.summary %}<article><h3>{{item.label}}</h3><p class="pod-summary-title">{{item.title|linebreaks}}</p><p class="pod-summary-body">{{item.body}}</p></article>{% endfor %}</div>
+  </section>
+  <section class="case-section" id="workflow" aria-labelledby="workflow-title">
+    <h2 class="pod-section-title" id="workflow-title">{{project.workflowTitle}}</h2><p class="case-section-intro">{{project.workflowIntro}}</p>
+    <div class="ai-pipeline">{% for lane in project.pipeline %}<div class="ai-pipeline-lane"><h3>{{lane.label}}</h3><ol>{% for stage in lane.stages %}<li>{{stage}}</li>{% endfor %}</ol></div>{% endfor %}<p class="ai-pipeline-merge">{{project.pipelineMerge}}</p></div>
+    <ol class="ai-technical-steps">{% for step in project.technicalSteps %}<li>
+      <div class="ai-step-heading"><span aria-hidden="true">0{{loop.index}}</span><div><h3>{{step.title}}</h3><p class="ai-tools">{{step.tools}}</p></div></div>
+      <div class="ai-step-content {{ 'has-evidence' if step.image }}"><div><p>{{step.body}}</p><p class="ai-step-result">{{step.result}}</p></div>{% if step.image %}<img src="{{step.image.src}}" alt="{{step.image.alt}}" width="1280" height="720" loading="lazy">{% endif %}</div>
+    </li>{% endfor %}</ol>
+  </section>
+  <section class="case-section" id="results" aria-labelledby="results-title">
+    <h2 class="pod-section-title" id="results-title">{{project.outcomeTitle}}</h2>
+    <dl class="ai-comparison">{% for item in project.comparison %}<div><dt>{{item.label}}</dt><dd><strong>{{item.value}}</strong><p>{{item.body}}</p></dd></div>{% endfor %}</dl>
+    <p class="data-note">{{project.estimateNote}}</p>
+    <h3 class="ai-formats-title">{{project.formatsTitle}}</h3><ul class="ai-formats">{% for ratio,platform in project.formats %}<li><strong>{{ratio}}</strong><span>{{platform}}</span></li>{% endfor %}</ul>
+    <p class="case-section-intro">{{project.closing}}</p>
+  </section>
+  <a class="next-project" href="/projects/{{project.nextSlug}}/"><p class="eyebrow">NEXT PROJECT</p><h2>{{project.nextTitle}} <span aria-hidden="true">↗</span></h2><p>{{project.nextDesc}}</p></a>
+</main>
+{% endblock %}

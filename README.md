@@ -10,6 +10,7 @@ The portfolio defaults to English. The navigation’s **中文 / EN** link switc
 | Sleepal sleep pod case study | `/projects/sleep-pod/` |
 | Sleepal landing page case study | `/projects/landing-page/` |
 | Sleepal marketing dashboard case study | `/projects/marketing-dashboard/` |
+| AI product film case study | `/projects/ai-product-visuals/` |
 | Blog | `/zh/` |
 | English blog introduction | `/zh/en/` |
 

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdfcf9">
+  <title>AI 产品影像｜Yuxing</title><meta name="description" content="以小米智能屏显开关 2 为例，将工业模型、AI 场景与脚本化渲染结合，完成产品主图视频与视觉图片。">
+  <link rel="canonical" href="https://thingamab0b.github.io/cn/projects/ai-product-visuals/">
+  <link rel="alternate" hreflang="en" href="https://thingamab0b.github.io/projects/ai-product-visuals/">
+  <link rel="alternate" hreflang="zh-CN" href="https://thingamab0b.github.io/cn/projects/ai-product-visuals/">
+  <link rel="alternate" hreflang="x-default" href="https://thingamab0b.github.io/projects/ai-product-visuals/">
+  <script src="/assets/portfolio/language.js"></script>
+  <link rel="icon" href="/assets/portfolio/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/portfolio/fonts/outfit-variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/assets/portfolio/portfolio.css">
+
+  <script src="/assets/portfolio/portfolio.js" defer></script>
+
+<link rel="stylesheet" href="/assets/portfolio/sleep-pod.css">
+<link rel="stylesheet" href="/assets/portfolio/portfolio-refinements.css">
+<link rel="stylesheet" href="/assets/portfolio/ai-product-visuals.css">
+
+</head>
+<body class="case-page" id="top">
+<a class="skip-link" href="#main">跳至正文</a>
+<header class="site-header highlight-border" data-node-id="1:10">
+  <a class="wordmark" href="/cn/" aria-label="Yuxing 作品集首页">Yuxing.</a>
+  <nav aria-label="主导航">
+    <a href="/cn/" class="">首页</a>
+    <a href="/cn/#about">关于我</a>
+    <a href="/cn/#experience">经历</a>
+    <a href="/cn/#projects" class="active highlight-border" aria-current="true">项目</a>
+  </nav>
+  <a class="language-switch" href="/projects/ai-product-visuals/" data-language="en" lang="en" aria-label="Switch to English">EN</a>
+</header>
+
+<main id="main" class="case-content sleep-pod-case ai-visuals-case wrap">
+  <header class="case-intro">
+    <div class="case-meta"><a href="/cn/#projects">← ALL PROJECTS</a><span>2026.09–10 / AI &amp; PRODUCT VISUALS</span></div>
+    <h1>用 AI 制作产品视频与图片</h1><p class="case-lead">工业模型 × AI 场景 × 脚本化渲染与合成</p>
+  </header>
+  <section class="case-section" id="film" aria-labelledby="film-title">
+    <h2 class="pod-section-title" id="film-title">先看成片</h2>
+    <figure class="ai-film">
+      <video controls playsinline preload="none" poster="/assets/portfolio/projects/ai-product-visuals/cover.webp" width="1280" height="720" aria-label="先看成片">
+        <source src="/assets/portfolio/projects/ai-product-visuals/product-film.mp4" type="video/mp4">
+        <a href="/assets/portfolio/projects/ai-product-visuals/product-film.mp4">浏览器不支持视频播放，可直接打开 MP4。</a>
+      </video>
+      <figcaption>产品主图视频 · 京东 16:9 版本，约 50 秒。保留原片中文卖点与配乐，点击播放。</figcaption>
+    </figure>
+  </section>
+  <section class="case-section" id="overview" aria-label="项目概览">
+    <div class="pod-summary"><article><h3>项目目标</h3><p class="pod-summary-title">让人看懂产品，<br>
+也想象得到使用场景</p><p class="pod-summary-body">既展示屏幕、材质与接线结构，也把按键控制、灯光切换和场景联动放回真实的居家语境。</p></article><article><h3>我的职责</h3><p class="pod-summary-title">主导创意与分镜，<br>
+借助 AI 完成制作</p><p class="pod-summary-body">从原始模型与屏幕素材出发，借助 AI 编写三维和合成脚本，生成环境视频，完成时序对齐、超分、画幅适配与核验。</p></article><article><h3>项目成果</h3><p class="pod-summary-title">约 4 天完成主体制作，<br>
+继续细调与适配</p><p class="pod-summary-body">形成约 50 秒产品视频，交付 5 种平台尺寸，并扩展暖金建筑风格 KV。后续继续调整材质、衔接和画幅。</p></article></div>
+  </section>
+  <section class="case-section" id="workflow" aria-labelledby="workflow-title">
+    <h2 class="pod-section-title" id="workflow-title">技术路径：从工业模型到成片</h2><p class="case-section-intro">我把制作拆成两条并行路径：产品由原始模型渲染，环境由 AI 生成；再通过脚本将产品、屏幕和场景合成到同一时间线。</p>
+    <div class="ai-pipeline"><div class="ai-pipeline-lane"><h3>产品路径</h3><ol><li>STP 工业模型 + 屏幕素材</li><li>AI 辅助 Python / Blender</li><li>产品渲染 + UI 图层</li></ol></div><div class="ai-pipeline-lane"><h3>场景路径</h3><ol><li>参考图 + 动作描述</li><li>Flow 场景视频生成</li><li>居家场景 + 人物动作</li></ol></div><p class="ai-pipeline-merge">脚本合成与时序对齐 → 超分与画幅适配 → 多平台成片</p></div>
+    <ol class="ai-technical-steps"><li>
+      <div class="ai-step-heading"><span aria-hidden="true">01</span><div><h3>工业模型转换与资产准备</h3><p class="ai-tools">STP · Python · Blender</p></div></div>
+      <div class="ai-step-content "><div><p>以原始 STP 装配模型为几何基础，转换 1,366 个实体、约 123 万个三角面；从产品正视素材提取真实屏幕 UI，分别管理产品、屏幕与环境。</p><p class="ai-step-result">输出：可用于布光、运镜与动画的产品模型和屏幕贴图。</p></div></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">02</span><div><h3>用 AI 编写三维场景与渲染脚本</h3><p class="ai-tools">Python · Blender Cycles · Metal GPU</p></div></div>
+      <div class="ai-step-content has-evidence"><div><p>借助 AI 编写和修改 Blender Python 脚本，设置相机轨迹、灯光、材质和接线动画。使用 Cycles / Metal GPU 渲染；按透明亚克力、背面丝印、细磨砂按键等真实工艺分层设置材质。</p><p class="ai-step-result">实现细节：保存镜头末帧的相机与灯光，供下一镜头承接；保留可编辑工程、贴图与帧序列。</p></div><img src="/assets/portfolio/projects/ai-product-visuals/wiring.webp" alt="成片中的开关背部接线与结构展示" width="1280" height="720" loading="lazy"></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">03</span><div><h3>生成场景，产品与文字单独保留</h3><p class="ai-tools">Flow · Reference images · Video generation</p></div></div>
+      <div class="ai-step-content "><div><p>根据参考图和动作描述生成卧室、客厅、窗帘与扫地机场景。将生成视频作为环境层，产品和 UI 用独立渲染与原始素材覆盖，避免模型重绘产品结构或屏幕文字。</p><p class="ai-step-result">实现细节：480 × 120 的显示内容按比例放入 696 × 167 黑条区域，保持真实屏幕布局。</p></div></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">04</span><div><h3>逐帧合成，对齐动作与设备响应</h3><p class="ai-tools">Python · Alpha compositing · Frame mapping</p></div></div>
+      <div class="ai-step-content has-evidence"><div><p>用透明通道合成产品、UI 与场景，并校正动作时点。例如双场景镜头中，客厅开灯提前 3 帧、卧室提前 2 帧，让两侧都与第 3 秒的按键触发对齐；用稳定帧修复生成素材开头多余的明暗变化。</p><p class="ai-step-result">输出：产品、屏幕与环境在同一时间线响应的合成镜头。</p></div><img src="/assets/portfolio/projects/ai-product-visuals/lighting.webp" alt="成片中客厅灯光模式与产品屏幕的同步展示" width="1280" height="720" loading="lazy"></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">05</span><div><h3>AI 超分与高分辨率合成</h3><p class="ai-tools">Real-ESRGAN · ncnn Vulkan · Lanczos</p></div></div>
+      <div class="ai-step-content "><div><p>对场景原始运动段的 90 帧进行 4 倍 AI 超分：1280 × 720 → 5120 × 2880，再缩小到 3840 × 2160。保留原帧到输出帧的映射，不改变动作时序；产品与文字沿用独立高清素材。</p><p class="ai-step-result">技术边界：这是 AI 上采样与高分辨率合成，不等于原生 4K 拍摄。</p></div></div>
+    </li><li>
+      <div class="ai-step-heading"><span aria-hidden="true">06</span><div><h3>画幅扩展、编码与交付核验</h3><p class="ai-tools">Background extension · Frame repair · MP4</p></div></div>
+      <div class="ai-step-content "><div><p>针对横屏、方形与竖屏分别调整取景，补全背景及越出旧画幅的产品或手臂。对镜头衔接、局部闪烁、阴影和明度逐项复核，检查输出时长、尺寸与完整解码。</p><p class="ai-step-result">输出：5 个平台版本，并保留源工程、制作脚本和检查记录，便于继续修改。</p></div></div>
+    </li></ol>
+  </section>
+  <section class="case-section" id="results" aria-labelledby="results-title">
+    <h2 class="pod-section-title" id="results-title">制作效率与交付结果</h2>
+    <dl class="ai-comparison"><div><dt>传统制作参考估算</dt><dd><strong>¥50,000+ / 约 3 周</strong><p>渲染师制作同类视频的参考预算与周期。</p></dd></div><div><dt>本项目主体制作</dt><dd><strong>约 4 天</strong><p>由我主导，结合 AI 生成、脚本渲染与后期合成。</p></dd></div></dl>
+    <p class="data-note">传统成本与周期为我的经验估算，并非同一供应商的正式报价；约 4 天指主体制作，后续精修与平台适配另计。</p>
+    <h3 class="ai-formats-title">交付到实际平台尺寸</h3><ul class="ai-formats"><li><strong>16:9</strong><span>京东</span></li><li><strong>1:1</strong><span>抖音 / 有品</span></li><li><strong>3:4</strong><span>天猫</span></li><li><strong>1080 × 1188</strong><span>小米商城</span></li></ul>
+    <p class="case-section-intro">这套路径将三维渲染、生成式视频和后期合成连接起来：既能利用 AI 加快制作，也能通过模型、脚本与独立图层继续精确修改。</p>
+  </section>
+  <a class="next-project" href="/cn/projects/marketing-dashboard/"><p class="eyebrow">NEXT PROJECT</p><h2>Sleepal 数据看板 <span aria-hidden="true">↗</span></h2><p>从业务问题，到 AI 辅助全栈交付</p></a>
+</main>
+
+<footer class="site-footer" id="contact" data-node-id="1:189">
+  <div class="wrap footer-content">
+    <div class="footer-contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>Let’s talk.</h2><p class="footer-description">聊聊产品、增长，或下一次合作。</p></div>
+      <div class="email-block"><p class="eyebrow">EMAIL</p><a class="email-button highlight-border" href="mailto:yuxing_young@163.com">yuxing_young@163.com <img src="/assets/portfolio/figma/imgGroup.svg" alt="" width="13.6" height="13.6"></a></div>
+    </div>
+    <div class="footer-bottom"><a class="footer-wordmark" href="/cn/">Yuxing.</a><span>Product &amp; Marketing</span><a class="blog-link" href="/zh/">博客 ↗</a><span class="copyright">© 2026 Yuxing Yang</span><a class="back-to-top" href="#top">返回顶部 <img src="/assets/portfolio/figma/imgGroup1.svg" alt="" width="15.6" height="15.6"></a></div>
+  </div>
+</footer>
+</body>
+</html>

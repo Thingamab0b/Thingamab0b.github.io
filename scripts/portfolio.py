@@ -40,7 +40,7 @@ def render():
     for project in projects:
         for section, anchor in zip(project['sections'], anchors.get(project['slug'], [])):
             section['anchor'] = anchor
-        template = {'sleep-pod': 'sleep-pod.html', 'landing-page': 'sleepal-dtc.html', 'marketing-dashboard': 'sleepal-dashboard.html'}.get(project['slug'], 'project.html')
+        template = {'sleep-pod': 'sleep-pod.html', 'landing-page': 'sleepal-dtc.html', 'marketing-dashboard': 'sleepal-dashboard.html', 'ai-product-visuals': 'ai-product-visuals.html'}.get(project['slug'], 'project.html')
         render_page(template, f"/projects/{project['slug']}/", stages=stages, mediaRoot='/assets/portfolio/projects/sleep-pod/experience/', project=project, home=False, title=f"{project['key']}｜Yuxing", description=project['brief'])
     render_page('sleepal-experience.html', '/projects/sleep-pod/experience/', stages=stages, mediaRoot='/assets/portfolio/projects/sleep-pod/experience/')
 

@@ -31,9 +31,9 @@ def target_for(path):
     return target / 'index.html' if target.is_dir() else target
 
 
-pages = ['/', '/projects/sleep-pod/', '/projects/sleep-pod/experience/', '/projects/landing-page/', '/projects/marketing-dashboard/', '/zh/',
+pages = ['/', '/projects/sleep-pod/', '/projects/sleep-pod/experience/', '/projects/landing-page/', '/projects/marketing-dashboard/', '/projects/ai-product-visuals/', '/zh/',
          '/zh/en/', '/zh/blog/', '/zh/me/footprint/', '/zh/tech/thesis/']
-portfolio_pages = pages[:5]
+portfolio_pages = pages[:6]
 pages += ['/cn' + path for path in portfolio_pages]
 checked = 0
 for path in pages:

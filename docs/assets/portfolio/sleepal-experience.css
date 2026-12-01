@@ -6,7 +6,7 @@
 .experience-heading h1{font-size:clamp(30px,3.1vw,48px);font-weight:500;line-height:1.4}
 .experience-heading p{margin-top:10px;color:var(--muted);font-size:18px;line-height:1.6}
 /* Latest Figma 86:1812: a moving ruler above the centered video composition. */
-.experience-timeline{position:relative;width:100%;margin-left:14.6%}
+.experience-timeline{position:relative;width:100%;margin-left:0}
 .experience-stages{overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;padding:6px 0;scroll-behavior:auto;cursor:grab;touch-action:pan-y;user-select:none;mask-image:linear-gradient(to right,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
 .experience-stages.scrubbing,.experience-stages.scrubbing button{cursor:grabbing}
 .experience-stages::-webkit-scrollbar{display:none}
@@ -41,13 +41,13 @@
 .experience-explanation h2{font-size:24px;font-weight:500;line-height:1.5;margin-bottom:6px}
 .experience-explanation>div:first-child{flex:1;min-width:0}
 .experience-explanation>div>p{font-size:15px;line-height:1.8;color:var(--muted)}
-.experience-playback{flex-shrink:0;width:128px}
+.experience-playback{flex:0 0 230px;max-width:100%}
 .player-transport{display:flex;justify-content:center;align-items:center;gap:18px}
 .experience-playback button{display:grid;place-items:center;padding:0;border-radius:50%;flex-shrink:0;transition:background .2s,transform .2s}
 .experience-playback button:active{transform:scale(.95)}
 .experience-primary{width:56px;height:56px;background:var(--accent);color:var(--inverse)}
 .experience-primary:hover{background:var(--accent-hover)}.experience-primary:disabled{opacity:.65}
-.experience-secondary{width:40px;height:40px;background:transparent;color:var(--accent)}
+.experience-secondary{width:44px;height:44px;background:transparent;color:var(--accent)}
 .experience-secondary:hover{background:var(--soft)}
 .player-icon{display:block;width:24px;height:24px}
 .experience-primary .player-icon{width:27px;height:27px}
@@ -62,9 +62,21 @@
 .experience-viewer>div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 4px 12px;font-size:14px}
 .experience-viewer button{padding:6px 12px;border-radius:20px;background:var(--soft);color:var(--accent)}
 .experience-viewer video{display:block;width:100%;max-height:78vh;aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:12px}
-@media(min-width:1024px){.experience-timeline{margin-top:-16px}.experience-layout{min-height:1339px;justify-content:flex-start}}
+@media(min-width:1024px){.experience-timeline{margin-top:-16px}.experience-layout{justify-content:flex-start}}
 @media(max-width:1023px){.experience-layout{width:88%;padding-top:32px;gap:24px}.experience-timeline{margin-left:0}.paired-media{width:84%;margin-bottom:48px}.experience-explanation{width:100%;gap:24px}}
-@media(max-width:639px){.experience-layout{width:90%;gap:24px;padding-bottom:40px}.experience-context{font-size:11px}.experience-heading h1{font-size:30px}.experience-heading p{font-size:15px}.paired-media{width:90%;margin-bottom:36px}.video-frame{border-radius:14px}.field-support{width:36%;right:-5.5%;bottom:-30px}.field-support .video-frame{border-radius:8px}.product-light{width:24%;left:-6%;bottom:-34px}.experience-explanation{flex-direction:column;align-items:stretch;gap:20px}.experience-explanation h2{font-size:22px}.experience-playback{align-self:flex-end}}
+@media(max-width:639px){.experience-layout{width:90%;gap:24px;padding-bottom:40px}.experience-context{font-size:11px}.experience-heading h1{font-size:30px}.experience-heading p{font-size:15px}.paired-media{width:90%;margin-bottom:36px}.video-frame{border-radius:14px}.field-support{width:33.333%;right:-5.5%;bottom:-30px}.field-support .video-frame{border-radius:8px}.product-light{width:24%;left:-6%;bottom:-34px}.experience-explanation{flex-direction:column;align-items:stretch;gap:20px}.experience-explanation h2{font-size:22px}.experience-playback{align-self:stretch;flex-basis:auto}}
 @media(prefers-reduced-motion:reduce){.experience-stages button,.experience-stages .stage-number,.experience-playback button{transition:none}}
 
 .timeline-playhead:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+/* Quiet controls follow the existing sage palette and rounded typography. */
+.video-expand span{position:absolute;right:8px;bottom:8px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--canvas);color:var(--accent);font-size:22px;line-height:1}
+.field-status{width:84.5%;margin:-10px auto 0;color:var(--muted);font-size:13px;line-height:1.6}
+.field-status:empty{display:none}
+.player-options{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:12px}
+.experience-playback .player-options button{min-height:44px;border-radius:22px;padding:8px 14px;background:var(--soft);color:var(--accent);font-size:13px;line-height:1.4}
+.experience-playback .player-options button[hidden]{display:none}
+.experience-playback .player-options button:hover{background:var(--border)}
+#playback-status{margin-top:8px;min-height:42px;font-size:12px;line-height:1.6;color:var(--muted);text-align:center}
+.experience-layout button:focus-visible,.experience-viewer button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:639px){.experience-explanation{gap:16px}.field-status{width:100%;margin-top:0}.player-transport{gap:24px}#playback-status{min-height:20px}.experience-playback{border-top:1px solid var(--border);padding-top:16px}}

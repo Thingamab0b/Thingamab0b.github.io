@@ -11,6 +11,7 @@
   <link rel="icon" href="/assets/portfolio/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/portfolio/portfolio.css">
   <link rel="stylesheet" href="/assets/portfolio/sleepal-experience.css">
+  <link rel="stylesheet" href="/assets/portfolio/portfolio-refinements.css">
   <script src="/assets/portfolio/sleepal-experience.js" defer></script>
   <script>
     if (['localhost', '127.0.0.1'].includes(location.hostname) && location.hash.includes('figmacapture=')) {
@@ -26,7 +27,8 @@
 <main class="experience-layout" id="main" data-initial-stage="2">
   <header class="experience-context"><a href="/projects/sleep-pod/">← Sleepal / CES 2026</a><a class="language-switch" href="/cn/projects/sleep-pod/experience/" data-language="zh" lang="zh-CN" aria-label="Switch to Chinese">中文</a></header>
   <div class="experience-heading"><h1>See the screen. Understand the experience.</h1><p>From heart rate and breathing to relaxation and wake-up. On-site footage brings each step to life.</p></div>
-    <nav class="experience-timeline" aria-label="Experience stages">
+    <div class="experience-guide"><label for="experience-stage-select">Choose a stage</label><select id="experience-stage-select"><option value="0">01 · Enter</option><option value="1">02 · Lie down</option><option value="2" selected>03 · Heart &amp; breathing</option><option value="3">04 · Wind down</option><option value="4">05 · Live monitoring</option><option value="5">06 · Wake up</option><option value="6">07 · Turn to snooze</option><option value="7">08 · Get up &amp; report</option></select><span class="timeline-hint">Drag the timeline or choose a stage</span></div>
+  <nav class="experience-timeline" aria-label="Experience stages">
     <div class="experience-stages"><div class="stage-track">
       <button type="button" data-stage="0" aria-current="false"><span class="stage-number">01</span><span class="stage-label">Enter</span><span class="stage-ticks" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span></button>
       <button type="button" data-stage="1" aria-current="false"><span class="stage-number">02</span><span class="stage-label">Lie down</span><span class="stage-ticks" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span></button>
@@ -39,22 +41,26 @@
     </div></div><span class="timeline-playhead" aria-hidden="true"></span>
   </nav>
   <section class="paired-media" aria-label="On-site and screen footage">
-    <figure class="screen-primary"><div class="video-frame"><video id="screen-video" muted playsinline preload="metadata" poster="/assets/portfolio/projects/sleep-pod/experience/screen-sense.jpg" src="/assets/portfolio/projects/sleep-pod/experience/screen-sense.mp4" aria-label="Screen guidance for heart rate and breathing detection"></video></div></figure>
+    <figure class="screen-primary"><figcaption>Screen experience</figcaption><div class="video-frame"><video id="screen-video" muted playsinline preload="metadata" poster="/assets/portfolio/projects/sleep-pod/experience/screen-sense.jpg" aria-label="Screen guidance for heart rate and breathing detection"></video></div></figure>
     <div class="product-light" role="img" aria-label="Sleepal lamp brightens and dims with the experience"><span class="product-frames"><img src="/assets/portfolio/projects/sleep-pod/experience/light-000.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="0"><img src="/assets/portfolio/projects/sleep-pod/experience/light-020.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="20"><img src="/assets/portfolio/projects/sleep-pod/experience/light-040.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="40"><img src="/assets/portfolio/projects/sleep-pod/experience/light-060.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="60"><img src="/assets/portfolio/projects/sleep-pod/experience/light-080.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="80"><img src="/assets/portfolio/projects/sleep-pod/experience/light-100.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="100"></span></div>
-    <figure class="field-support"><div class="video-frame"><video id="field-video" muted playsinline preload="metadata" poster="/assets/portfolio/projects/sleep-pod/experience/field-sense.jpg?v=person-2" src="/assets/portfolio/projects/sleep-pod/experience/field-sense.mp4?v=person-2" aria-label="Heart rate and breathing detection at CES"></video><button type="button" class="video-expand" data-expand="field-video" aria-label="Expand on-site video"></button></div></figure>
+    <figure class="field-support"><figcaption>On-site footage</figcaption><div class="video-frame"><video id="field-video" muted playsinline preload="metadata" poster="/assets/portfolio/projects/sleep-pod/experience/field-sense.jpg?v=person-2" aria-label="Heart rate and breathing detection at CES"></video><button type="button" class="video-expand" data-expand="field-video" aria-label="Expand on-site video"><span aria-hidden="true">↗</span></button></div></figure>
   </section>
-  <section class="experience-explanation" aria-live="polite">
-    <div><h2 id="stage-title">Sense your heartbeat and breathing. No wearable needed.</h2><p id="stage-description">First ask visitors to stay still, then explain that heart rate and breathing are being detected, making contactless sensing understandable.</p></div>
+  <p id="field-status" class="field-status" role="status"></p>
+  <section class="experience-explanation">
+    <div aria-live="polite"><h2 id="stage-title">Sense your heartbeat and breathing. No wearable needed.</h2><p id="stage-description">First ask visitors to stay still, then explain that heart rate and breathing are being detected, making contactless sensing understandable.</p></div>
     <div class="experience-playback">
       <div class="player-transport" role="group" aria-label="Experience playback controls">
         <button type="button" id="play-experience" class="experience-primary" data-state="play" aria-label="Play experience" title="Play experience">
           <svg class="player-icon icon-play" viewbox="0 0 24 24" aria-hidden="true"><path d="M8 4.5a1 1 0 0 0-1.5.87v13.26A1 1 0 0 0 8 19.5l11-6.63a1 1 0 0 0 0-1.74Z" fill="currentColor"/></svg>
           <svg class="player-icon icon-pause" viewbox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
           <svg class="player-icon icon-replay" viewbox="0 0 24 24" aria-hidden="true"><path d="M5 8a8 8 0 1 1-1 7M5 3v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span id="play-label">Play</span>
         </button>
-        <button type="button" id="next-stage" class="experience-secondary" aria-label="Next stage" title="Next stage"><svg class="player-icon" viewbox="0 0 24 24" aria-hidden="true"><path d="M5 5.5v13l10-6.5Z" fill="currentColor"/><rect x="17" y="5" width="2.5" height="14" rx="1" fill="currentColor"/></svg></button>
+        <button type="button" id="next-stage" class="experience-secondary" aria-label="Next stage" title="Next stage"><svg class="player-icon" viewbox="0 0 24 24" aria-hidden="true"><path d="M5 5.5v13l10-6.5Z" fill="currentColor"/><rect x="17" y="5" width="2.5" height="14" rx="1" fill="currentColor"/></svg><span>Next stage</span></button>
       </div>
-      <p id="playback-status" class="visually-hidden">Start from this stage</p>
+      <output id="experience-time" aria-live="off" aria-label="Playback time">00:12 / 01:31</output>
+      <div class="player-options"><button type="button" id="mute-experience" aria-pressed="false">Enable sound</button><button type="button" id="retry-experience" hidden>Retry videos</button></div>
+      <p id="playback-status" role="status">Start from this stage</p>
     </div>
   </section>
   <noscript><p>Enable JavaScript to switch stages and play paired clips.<a href="/assets/portfolio/projects/sleep-pod/experience/field-sense.mp4">Watch on-site footage</a> · <a href="/assets/portfolio/projects/sleep-pod/experience/screen-sense.mp4">Watch screen footage</a></p></noscript>

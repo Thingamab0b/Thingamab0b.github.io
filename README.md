@@ -10,7 +10,7 @@ The portfolio defaults to English. The navigation’s **中文 / EN** link switc
 | Sleepal sleep pod case study | `/projects/sleep-pod/` |
 | Sleepal landing page case study | `/projects/landing-page/` |
 | Sleepal marketing dashboard case study | `/projects/marketing-dashboard/` |
-| AI product film case study | `/projects/ai-product-visuals/` |
+| AI product film and images case study | `/projects/ai-product-visuals/` |
 | Blog | `/zh/` |
 | English blog introduction | `/zh/en/` |
 
@@ -23,10 +23,13 @@ Install `mkdocs-material` in your Python environment, then run:
 ```sh
 mkdocs build
 python scripts/check_site.py
+node --test scripts/check_experience.mjs
 python -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
 
 Open `http://127.0.0.1:8000/`. Rebuild after edits and refresh the browser. Alternatively, `mkdocs serve -a 127.0.0.1:8000` provides a development server that watches the portfolio templates and JSON as well as the blog sources.
+
+The dependency-free Node player checks cover stage progression, cancellation, resource cleanup, failure isolation, retry, sound, viewer lifecycle, and vertical scrolling. They use simulated media; also review real playback and responsive layout in the local preview.
 
 ## Editing
 
@@ -39,7 +42,7 @@ Open `http://127.0.0.1:8000/`. Rebuild after edits and refresh the browser. Alte
 - `scripts/portfolio.py`: MkDocs pre-build hook that renders the templates into `docs/index.html` and `docs/projects/*/index.html`. Edit the source templates/data instead of these generated files.
 - `scripts/portfolio_locale.py`: localizes rendered text, accessibility labels and embedded experience data, and resolves Chinese portfolio links. Interactive control text is localized in the corresponding JavaScript files using `portfolioText`.
 
-Desktop content occupies 70% of the viewport; tablet and phone layouts use wider margins and fewer carousel cards. All webfonts and portfolio assets are served locally. Dashboard interaction uses explicitly labeled demonstration data.
+The homepage uses the centered portrait layout with 70% desktop content width and a responsive project carousel. Project pages retain the bounded 84% layout. The Sleepal case study includes chapter links and a labelled eight-stage selector alongside the timeline. All webfonts and portfolio assets are served locally. Dashboard interaction uses explicitly labeled demonstration data.
 
 The homepage uses native scrolling with subtle hero parallax on desktop and one-time reveals for experience and skills. Parallax is disabled below 768px; all decorative motion respects `prefers-reduced-motion`.
 

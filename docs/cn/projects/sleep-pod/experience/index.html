@@ -11,6 +11,7 @@
   <link rel="icon" href="/assets/portfolio/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/portfolio/portfolio.css">
   <link rel="stylesheet" href="/assets/portfolio/sleepal-experience.css">
+  <link rel="stylesheet" href="/assets/portfolio/portfolio-refinements.css">
   <script src="/assets/portfolio/sleepal-experience.js" defer></script>
   <script>
     if (['localhost', '127.0.0.1'].includes(location.hostname) && location.hash.includes('figmacapture=')) {
@@ -26,7 +27,8 @@
 <main class="experience-layout" id="main" data-initial-stage="2">
   <header class="experience-context"><a href="/cn/projects/sleep-pod/">← Sleepal / CES 2026</a><a class="language-switch" href="/projects/sleep-pod/experience/" data-language="en" lang="en" aria-label="Switch to English">EN</a></header>
   <div class="experience-heading"><h1>看见屏幕，理解体验。</h1><p>从心跳与呼吸，到助眠与唤醒。现场片段辅助理解每一步。</p></div>
-    <nav class="experience-timeline" aria-label="体验阶段">
+    <div class="experience-guide"><label for="experience-stage-select">选择体验阶段</label><select id="experience-stage-select"><option value="0">01 · 进入空间</option><option value="1">02 · 躺下</option><option value="2" selected>03 · 心跳与呼吸</option><option value="3">04 · 助眠</option><option value="4">05 · 实时监测</option><option value="5">06 · 唤醒</option><option value="6">07 · 翻身贪睡</option><option value="7">08 · 离床与报告</option></select><span class="timeline-hint">左右拖动时间轴，或直接选择阶段</span></div>
+  <nav class="experience-timeline" aria-label="体验阶段">
     <div class="experience-stages"><div class="stage-track">
       <button type="button" data-stage="0" aria-current="false"><span class="stage-number">01</span><span class="stage-label">进入空间</span><span class="stage-ticks" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span></button>
       <button type="button" data-stage="1" aria-current="false"><span class="stage-number">02</span><span class="stage-label">躺下</span><span class="stage-ticks" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span></button>
@@ -39,22 +41,26 @@
     </div></div><span class="timeline-playhead" aria-hidden="true"></span>
   </nav>
   <section class="paired-media" aria-label="现场与屏幕对照">
-    <figure class="screen-primary"><div class="video-frame"><video id="screen-video" muted playsinline preload="metadata" poster="/assets/portfolio/projects/sleep-pod/experience/screen-sense.jpg" src="/assets/portfolio/projects/sleep-pod/experience/screen-sense.mp4" aria-label="屏幕提示感知心跳与呼吸"></video></div></figure>
+    <figure class="screen-primary"><figcaption>屏幕主视角</figcaption><div class="video-frame"><video id="screen-video" muted playsinline preload="metadata" poster="/assets/portfolio/projects/sleep-pod/experience/screen-sense.jpg" aria-label="屏幕提示感知心跳与呼吸"></video></div></figure>
     <div class="product-light" role="img" aria-label="Sleepal 产品灯光，随体验渐亮渐暗"><span class="product-frames"><img src="/assets/portfolio/projects/sleep-pod/experience/light-000.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="0"><img src="/assets/portfolio/projects/sleep-pod/experience/light-020.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="20"><img src="/assets/portfolio/projects/sleep-pod/experience/light-040.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="40"><img src="/assets/portfolio/projects/sleep-pod/experience/light-060.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="60"><img src="/assets/portfolio/projects/sleep-pod/experience/light-080.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="80"><img src="/assets/portfolio/projects/sleep-pod/experience/light-100.png" width="1200" height="1800" alt="" aria-hidden="true" decoding="async" data-light-level="100"></span></div>
-    <figure class="field-support"><div class="video-frame"><video id="field-video" muted playsinline preload="metadata" poster="/assets/portfolio/projects/sleep-pod/experience/field-sense.jpg?v=person-2" src="/assets/portfolio/projects/sleep-pod/experience/field-sense.mp4?v=person-2" aria-label="CES 现场心跳与呼吸感知"></video><button type="button" class="video-expand" data-expand="field-video" aria-label="放大现场视频"></button></div></figure>
+    <figure class="field-support"><figcaption>现场实拍</figcaption><div class="video-frame"><video id="field-video" muted playsinline preload="metadata" poster="/assets/portfolio/projects/sleep-pod/experience/field-sense.jpg?v=person-2" aria-label="CES 现场心跳与呼吸感知"></video><button type="button" class="video-expand" data-expand="field-video" aria-label="放大现场视频"><span aria-hidden="true">↗</span></button></div></figure>
   </section>
-  <section class="experience-explanation" aria-live="polite">
-    <div><h2 id="stage-title">不必佩戴，也能感知心跳与呼吸。</h2><p id="stage-description">先提示保持静止，再说明正在感知心跳与呼吸，让非接触式监测变得可理解。</p></div>
+  <p id="field-status" class="field-status" role="status"></p>
+  <section class="experience-explanation">
+    <div aria-live="polite"><h2 id="stage-title">不必佩戴，也能感知心跳与呼吸。</h2><p id="stage-description">先提示保持静止，再说明正在感知心跳与呼吸，让非接触式监测变得可理解。</p></div>
     <div class="experience-playback">
       <div class="player-transport" role="group" aria-label="体验播放控制">
         <button type="button" id="play-experience" class="experience-primary" data-state="play" aria-label="播放体验" title="播放体验">
           <svg class="player-icon icon-play" viewbox="0 0 24 24" aria-hidden="true"><path d="M8 4.5a1 1 0 0 0-1.5.87v13.26A1 1 0 0 0 8 19.5l11-6.63a1 1 0 0 0 0-1.74Z" fill="currentColor"/></svg>
           <svg class="player-icon icon-pause" viewbox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
           <svg class="player-icon icon-replay" viewbox="0 0 24 24" aria-hidden="true"><path d="M5 8a8 8 0 1 1-1 7M5 3v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span id="play-label">播放</span>
         </button>
-        <button type="button" id="next-stage" class="experience-secondary" aria-label="下一阶段" title="下一阶段"><svg class="player-icon" viewbox="0 0 24 24" aria-hidden="true"><path d="M5 5.5v13l10-6.5Z" fill="currentColor"/><rect x="17" y="5" width="2.5" height="14" rx="1" fill="currentColor"/></svg></button>
+        <button type="button" id="next-stage" class="experience-secondary" aria-label="下一阶段" title="下一阶段"><svg class="player-icon" viewbox="0 0 24 24" aria-hidden="true"><path d="M5 5.5v13l10-6.5Z" fill="currentColor"/><rect x="17" y="5" width="2.5" height="14" rx="1" fill="currentColor"/></svg><span>下一阶段</span></button>
       </div>
-      <p id="playback-status" class="visually-hidden">从当前阶段开始</p>
+      <output id="experience-time" aria-live="off" aria-label="播放时间">00:12 / 01:31</output>
+      <div class="player-options"><button type="button" id="mute-experience" aria-pressed="false">开启声音</button><button type="button" id="retry-experience" hidden>重试视频</button></div>
+      <p id="playback-status" role="status">从当前阶段开始</p>
     </div>
   </section>
   <noscript><p>启用 JavaScript 后可切换阶段与播放配对片段。<a href="/assets/portfolio/projects/sleep-pod/experience/field-sense.mp4">观看现场片段</a> · <a href="/assets/portfolio/projects/sleep-pod/experience/screen-sense.mp4">观看屏幕片段</a></p></noscript>

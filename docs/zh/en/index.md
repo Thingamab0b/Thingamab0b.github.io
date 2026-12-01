@@ -1,18 +1,16 @@
 # Hi there 👋
 
-Glad to meet you there. This is Yuxing's blog. 👩🏻‍💻
+Glad to meet you here. This is Yuxing's blog. 👩🏻‍💻
 
-Another name I use in social media is Thingamabob, sometimes written as Thingamab0b when the original one is occupied by other users.
+Another name I use on social media is Thingamabob, sometimes written as Thingamab0b when the original handle is already taken.
 
-My English name you may know is Lydia. It's a protagonist's name in the novel *Everything I never told you*. I have experienced similar with that girl, but that's a long story and I don't wanna expand it there. Yh, that's basically all about my English name.
+My English name is Lydia. It comes from the protagonist of the novel *Everything I Never Told You*. I resonated deeply with her story—though that's a long story for another time. Yeah, that's basically how I got my English name.
 
-You can turn the language to English at the top right corner, but unfortunately :/ I haven't translated all the contents into English (it's a big project). So currently the only thing you could see is this page.
+Most of the articles in this blog are written in Chinese (translating everything is a big project :/). If you'd like to view my work and experience in English, head over to my [English Portfolio](/). For the Chinese blog posts, browser translation works reasonably well! 👀
 
-If you are pretty interested in these contents, try to use Google translate. 👀
+Alright! Welcome to my blog :)
 
-Alright! Welcome to my blog :) 
-
-Contact me by
+You can reach me via:
 ### :octicons-mail-16: Mail
 Personal email: yuxing_young@163.com
 
@@ -21,7 +19,7 @@ Gmail: lydia.yxyang@gmail.com
 ### :fontawesome-brands-instagram: Instagram
 thingamab0b_
 
-Note that the penultimate charater is zero (0) not o.
+Note that the penultimate character is a zero (0), not the letter "o".
 
 [![](card/ins.png)](https://www.instagram.com/thingamab0b_/)
 
@@ -30,10 +28,10 @@ Save the card and scan the code
 
 ![](card/whatsapp.png)
 
-### :fontawesome-brands-github: github
+### :fontawesome-brands-github: GitHub
 Thingamab0b
 
-Similarly, it's zero not o.
+Similarly, it's a zero (0), not "o".
 
 [![](card/github.png)](https://github.com/Thingamab0b)
 

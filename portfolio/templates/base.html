@@ -15,6 +15,7 @@
   {% if home %}<link rel="preload" href="/assets/portfolio/figma/imgYuxingPortraitTransparent.png" as="image">{% endif %}
   <script src="/assets/portfolio/portfolio.js" defer></script>
   {% block extra_head %}{% endblock %}
+  {% if not home %}<link rel="stylesheet" href="/assets/portfolio/portfolio-refinements.css">{% endif %}
 </head>
 <body class="{{ 'home-page' if home else 'case-page' }}" id="top">
 <a class="skip-link" href="#main">跳至正文</a>
@@ -22,7 +23,7 @@
   <a class="wordmark" href="/" aria-label="Yuxing 作品集首页">Yuxing.</a>
   <nav aria-label="主导航">
     <a href="/" class="{{ 'active highlight-border' if home }}" {{ 'aria-current="page"'|safe if home }}>首页</a>
-    <a href="{{ '#about' if home else '/#about' }}">关于我</a>
+    <a href="{{ '#skills' if home else '/#skills' }}">关于我</a>
     <a href="{{ '#experience' if home else '/#experience' }}">经历</a>
     <a href="{{ '#projects' if home else '/#projects' }}" class="{{ 'active highlight-border' if not home }}" {{ 'aria-current="true"'|safe if not home }}>项目</a>
   </nav>
